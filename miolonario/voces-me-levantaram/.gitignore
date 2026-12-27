@@ -1,0 +1,4 @@
+# Materiais intermediários da grade; só o atlas editorial faz parte do player.
+assets/p[0-9]*.jpg
+grid.inc
+.hyperframes/

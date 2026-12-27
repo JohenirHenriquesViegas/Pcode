@@ -1,0 +1,7 @@
+# Vocês me levantaram | 720 × 1280, 30 fps
+
+Terraço na hora azul. Horizonte da cidade, juntas do piso e sombras marcam um único espaço. Azul #11213b, recorte de sol #ffd697, contornos #182724. A câmera começa baixa, acompanha o peso do corpo, passa pelo aperto de mãos, gira para o segundo apoio e acompanha quem toma a palavra. Reações intercaladas durante o relato mais longo. O gesto com o celular leva ao contraplano; recuo alto para revelar a distribuição do grupo. O 84 ocupa a posição da ficha do Samu. Grade 6 × 14, última casa vazia. Sem vinheta.
+
+Ordem e tempos absolutos das falas em `assets/cues.js`, a partir dos WAVs de `vozes.py`. Foley de roupa, impacto e solas, respiração, notas percutidas e acordes sustentados originais; reduzir cama sob voz. Legenda Manrope em marfim, palavra ativa amarela, blocos curtos. Os dois comentários de emoji têm reação física, sem texto falado.
+
+Catálogo oficial, componentes instalados para estudo: adaptar `camera-shake` (ruído interpolado por eixo), `focus-rack` (troca de foco entre distâncias), `directional-wipe` (máscara seguindo a mão), `caption-editorial-emphasis` (ajuste por bloco e ênfase), `count-up` (pulso de chegada), `grid-card-assemble` (cascata radial). Aplicar as curvas em tempo absoluto. Projeção, rig e contatos próprios para preservar o desenho e prender as mãos no mesmo ponto. Conferir extremos, contato, sete prints, telefone, geral e mosaico em snapshots e MP4.

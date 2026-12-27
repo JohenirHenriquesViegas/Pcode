@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Vocês me levantaram</title>
+<style>
+@font-face{font-family:Man;src:url(assets/manrope.woff2);font-weight:200 900}
+*{box-sizing:border-box}body{margin:0;background:#101521;color:#fff;font-family:Man,sans-serif}
+main,canvas,#sub{position:absolute;inset:0;width:720px;height:1280px;overflow:hidden}
+#wall{position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(6,360px);gap:14px;transform-origin:0 0;transform:translateX(-4000px)}
+article{padding:19px 15px;height:212px;border-radius:22px;display:grid;grid-template-columns:78px 1fr;grid-template-rows:39px 37px auto;align-items:center;border:2px solid;box-shadow:0 6px 15px #0004}
+.tone0{background:#194259;border-color:#4d8296}.tone1{background:#20493f;border-color:#599881}.tone2{background:#572d41;border-color:#99526a}.tone3{background:#624329;border-color:#ae8250}
+i,img{width:66px;height:66px;border-radius:50%}i{grid-row:1/3;display:grid;place-items:center;background:#ffffff25;font:800 32px Man;box-shadow:0 0 0 2px #ffffff70}
+b{font-weight:800;white-space:nowrap;letter-spacing:-.6px;align-self:end}strong{font-size:20px;color:#ffebcb}
+small{grid-column:1/3;white-space:pre-line;font:550 20px/1.34 Man;color:#faf3e9}
+#sub{pointer-events:none}#sources{display:none}
+</style><script src="assets/gsap.min.js"></script></head>
+<body><main id="filme" data-composition-id="filme" data-width="720" data-height="1280" data-fps="30" data-duration="73.5">
+<canvas id="palco" class="clip" data-track-index="0" data-start="0" data-duration="73.5" width="720" height="1280"></canvas>
+<canvas id="sub" width="720" height="1280" class="clip" data-start="0" data-duration="73.5" data-track-index="1" data-track-kind="captions"></canvas>
+<div id="sources"><img id="post0" src="assets/c0.png" alt=""><img id="post1" src="assets/c1.png" alt=""><img id="post2" src="assets/c2.png" alt=""><img id="post3" src="assets/c3.png" alt=""><img id="post4" src="assets/c4.png" alt=""><img id="post5" src="assets/c5.png" alt=""><img id="post6" src="assets/c6.png" alt=""><img id="atlas" src="assets/grade.png" alt=""></div>
+<audio id="mix" data-start="0" data-duration="73" data-track-index="2" src="assets/mix.wav"></audio>
+</main>
+<script src="assets/rig.js"></script><script src="assets/cues.js"></script>
+<script src="atores.js"></script><script src="camera.js"></script>
+<script>
+const tl=gsap.timeline({paused:true}), clock={set now(t){draw(t)},get now(){return 0}};
+tl.fromTo(clock,{now:0},{now:73.5,duration:73.5,ease:'none'},0);
+window.__timelines=window.__timelines||{};window.__timelines.filme=tl;
+window.addEventListener('hf-seek',e=>draw(e.detail.time));
+window.addEventListener('load',()=>document.fonts.ready.then(()=>draw(tl.time(),true)));
+</script></body></html>
