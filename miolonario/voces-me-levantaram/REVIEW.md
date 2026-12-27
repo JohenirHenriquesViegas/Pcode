@@ -1,0 +1,7 @@
+# Revisão v01
+
+- Decodificação integral: 2.205 quadros diferentes dos respectivos vizinhos. H.264 720 × 1280 a 30 fps, 4,74 Mb/s, 73,50 s. AAC estéreo, 48 kHz, 196 kb/s, 73,50 s. Loudness integrado −16,5 LUFS e pico real −1,6 dBTP. Comparação do AAC com a mixagem em 11 janelas: correlação mínima 0,9977 e deslocamento medido de 0 ms.
+- Inspeção visual de 82 instantes do MP4, incluindo impacto, foco, dedos, apoio no ombro, sete recortes, reações, celular, recuo alto, troca do número por uma identidade e mosaico aberto. Corrigidos o punho da manga e a posição do recorte no detalhe de 7 s, a transparência dos figurantes, o espaçamento da legenda e o horizonte de 18,4 a 36 s. Os perfis ficam pequenos no plano geral: a leitura individual ocorre durante a aproximação à primeira ficha e o início do recuo.
+- `npm test`: 31 testes passaram. `npm run check` dentro da pasta do filme, HyperFrames 0.10.75: passou. Aviso de conteúdo nas bordas: o desenho ocupa o quadro inteiro e os personagens entram pelas laterais. O verificador não mede contraste de texto pintado no canvas. O comando da raiz (0.10.15) excedeu o tempo de inicialização do Chrome.
+- Não houve audição subjetiva ou revisão humana em tempo real. A verificação de áudio foi feita por transcrição e medições; a de imagem, por amostragem visual e decodificação completa.
+- SHA-256: `985c2cf9765ae473256df77fe01bdd72be2879503751e4632c04f22b1e3f5627`.

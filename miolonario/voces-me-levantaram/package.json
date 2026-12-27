@@ -1,0 +1,12 @@
+{
+  "name": "miolonario-voces-me-levantaram",
+  "private": true,
+  "scripts": {
+    "check": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.75 check . --timeout 420s --budget 630s",
+    "snapshot": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.75 snapshot .",
+    "render": "node ../../.agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.75 render . --quality delivery --crf 16 --fps 30 --no-browser-gpu"
+  },
+  "devDependencies": {
+    "puppeteer-core": "26.3.0"
+  }
+}
