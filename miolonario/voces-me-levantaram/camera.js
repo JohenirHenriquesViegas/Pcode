@@ -29,7 +29,7 @@ function camera(){
  }
  let bump=pulse(.98,1.61,.09)*27+pulse(6.71,7.05,.06)*9
  X+=noise(T*2,90)*(5+bump)+6*sin(T*.96);Y+=noise(T*5,50)*(4+bump)+4*cos(T*2)
- H=Y-Z*(300+312*s(23,36)+crane*3180)
+ H=Y-Z*(300+312*s(18.4,22.6)+crane*3180)
 }
 function proj(x,z){
  let dx=x-X,depth=z*cos(az)-dx*sin(az),k=Z/(1+depth/10400)
