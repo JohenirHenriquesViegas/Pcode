@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Óbidos | Miolonário</title>
+<style>
+@font-face{font-family:Anton;src:url(assets/Anton-Regular.ttf)}
+@font-face{font-family:Plex;src:url(assets/Plex.ttf);font-weight:100 700}
+body{background:#092a31;margin:0}main{width:720px;height:1280px;position:relative;overflow:hidden}
+canvas{position:absolute;inset:0}
+</style>
+<script src="assets/gsap.min.js"></script></head>
+<body><main data-composition-id="obidos" data-width="720" data-height="1280" data-fps="30" data-start="0" data-duration="146.5">
+<canvas id="atlas" class="clip" width="720" height="1280" data-track-index="0" data-start="0" data-duration="146.5"></canvas>
+<canvas id="legenda" class="clip" width="720" height="1280" data-track-kind="captions" data-track-index="1" data-start="0" data-duration="146.5"></canvas>
+<audio id="narracao" src="assets/voz.wav" data-start="0" data-duration="145" data-track-index="2" data-volume="0.94"></audio>
+<audio id="foley" src="assets/som.wav" data-start="0" data-duration="146.5" data-track-index="3" data-volume="1"></audio>
+</main>
+<script src="assets/geo.js"></script><script src="assets/cues.js"></script>
+<script src="atlas.js"></script><script src="maquete.js"></script><script src="filme.js"></script>
+</body></html>
