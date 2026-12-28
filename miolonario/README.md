@@ -31,3 +31,6 @@ Preservar orientação solicitada mesmo quando regras antigas mencionarem soment
 - WorldStage 3D: personagens SVG 2D articulados em ambientes tridimensionais, com câmera em perspectiva. Ver [guia técnico e protótipo](direcao/WORLDSTAGE-3D.md).
 
 Direção obrigatória: [PROCESSO](direcao/PROCESSO.md), [IDENTIDADE](direcao/IDENTIDADE.md), [QA](direcao/RUBRICA-QA.md), [APRENDIZADOS](direcao/APRENDIZADOS.md). Guias: [2D Rig](direcao/2D-RIG.md), [3D](direcao/3D.md), [2D Motion](direcao/2D-MOTION.md).
+
+## Geografia e geopolítica
+Para vídeos de geografia, mapas, comparações territoriais e simulações de países, consultar [GEOGRAFIA](direcao/GEOGRAFIA.md). O guia reúne fontes oficiais, aquisição automatizada de mapas e bandeiras, representação 2D/3D, rigor cartográfico e narrativa, com Óbidos-PA como caso de referência. Combinar com o estilo e o briefing escolhidos; não impor estética única.
