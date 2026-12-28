@@ -1,0 +1,228 @@
+{
+  "text": "Cem bilhões de reais.\n\nCem bilhões de anos.\n\nE nem um grama de antimatéria.\n\nTalvez fosse melhor ter comido a banana.",
+  "voice": "Charon",
+  "style": "Português brasileiro, narrador adulto conversando com um amigo. Depois de um desastre, faça a conta do prejuízo. Desacelere, com decepção contida, deixe uma pausa entre cada frase. Enfatize nem UM grama. Só depois de respirar, entregue a última frase calmamente com humor seco, sem rir. Dicção clara, sem pressa.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "desfecho.wav",
+  "duration": 12.96,
+  "duration_ms": 12960,
+  "language": "pt",
+  "words": [
+    {
+      "word": " sem",
+      "start": 0,
+      "end": 0.46
+    },
+    {
+      "word": " bilhões",
+      "start": 0.46,
+      "end": 1.3
+    },
+    {
+      "word": " de",
+      "start": 1.3,
+      "end": 1.62
+    },
+    {
+      "word": " reais,",
+      "start": 1.62,
+      "end": 1.98
+    },
+    {
+      "word": " sem",
+      "start": 2.34,
+      "end": 3.82
+    },
+    {
+      "word": " bilhões",
+      "start": 3.82,
+      "end": 4.36
+    },
+    {
+      "word": " de",
+      "start": 4.36,
+      "end": 4.72
+    },
+    {
+      "word": " anos",
+      "start": 4.72,
+      "end": 5.1
+    },
+    {
+      "word": " e",
+      "start": 5.1,
+      "end": 6.5
+    },
+    {
+      "word": " nenhum",
+      "start": 6.5,
+      "end": 7.2
+    },
+    {
+      "word": " grama",
+      "start": 7.2,
+      "end": 7.9
+    },
+    {
+      "word": " diante",
+      "start": 7.9,
+      "end": 8.66
+    },
+    {
+      "word": " matéria.",
+      "start": 8.66,
+      "end": 9.26
+    },
+    {
+      "word": " Talvez",
+      "start": 10.6,
+      "end": 11.36
+    },
+    {
+      "word": " fosse",
+      "start": 11.36,
+      "end": 11.58
+    },
+    {
+      "word": " melhor",
+      "start": 11.58,
+      "end": 11.88
+    },
+    {
+      "word": " ter",
+      "start": 11.88,
+      "end": 12.06
+    },
+    {
+      "word": " comido",
+      "start": 12.06,
+      "end": 12.38
+    },
+    {
+      "word": " a",
+      "start": 12.38,
+      "end": 12.48
+    },
+    {
+      "word": " banana.",
+      "start": 12.48,
+      "end": 12.7
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 9.26,
+      "text": " sem bilhões de reais, sem bilhões de anos e nenhum grama diante matéria.",
+      "words": [
+        {
+          "word": " sem",
+          "start": 0,
+          "end": 0.46
+        },
+        {
+          "word": " bilhões",
+          "start": 0.46,
+          "end": 1.3
+        },
+        {
+          "word": " de",
+          "start": 1.3,
+          "end": 1.62
+        },
+        {
+          "word": " reais,",
+          "start": 1.62,
+          "end": 1.98
+        },
+        {
+          "word": " sem",
+          "start": 2.34,
+          "end": 3.82
+        },
+        {
+          "word": " bilhões",
+          "start": 3.82,
+          "end": 4.36
+        },
+        {
+          "word": " de",
+          "start": 4.36,
+          "end": 4.72
+        },
+        {
+          "word": " anos",
+          "start": 4.72,
+          "end": 5.1
+        },
+        {
+          "word": " e",
+          "start": 5.1,
+          "end": 6.5
+        },
+        {
+          "word": " nenhum",
+          "start": 6.5,
+          "end": 7.2
+        },
+        {
+          "word": " grama",
+          "start": 7.2,
+          "end": 7.9
+        },
+        {
+          "word": " diante",
+          "start": 7.9,
+          "end": 8.66
+        },
+        {
+          "word": " matéria.",
+          "start": 8.66,
+          "end": 9.26
+        }
+      ]
+    },
+    {
+      "start": 10.6,
+      "end": 12.7,
+      "text": " Talvez fosse melhor ter comido a banana.",
+      "words": [
+        {
+          "word": " Talvez",
+          "start": 10.6,
+          "end": 11.36
+        },
+        {
+          "word": " fosse",
+          "start": 11.36,
+          "end": 11.58
+        },
+        {
+          "word": " melhor",
+          "start": 11.58,
+          "end": 11.88
+        },
+        {
+          "word": " ter",
+          "start": 11.88,
+          "end": 12.06
+        },
+        {
+          "word": " comido",
+          "start": 12.06,
+          "end": 12.38
+        },
+        {
+          "word": " a",
+          "start": 12.38,
+          "end": 12.48
+        },
+        {
+          "word": " banana.",
+          "start": 12.48,
+          "end": 12.7
+        }
+      ]
+    }
+  ]
+}

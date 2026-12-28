@@ -1,6 +1,20 @@
 # Miolonário — Missão Impossível: Antimatéria
 
-Episódio de sugestões dos seguidores. Data: 28/12/2026. Status: roteiro e direção aprovados para iniciar a produção; vídeo ainda não renderizado.
+Episódio de sugestões dos seguidores. Data: 28/12/2026. [MP4 v01](../../../out/antimateria-bananas_v01.mp4) · [direção](SPEC.md) · [validação](REVIEW.md) · [aprendizados](LEARNINGS.md).
+
+## Reproduzir a montagem
+Na raiz, com as dependências do estúdio instaladas:
+
+```sh
+P=miolonario/videos/antimateria-bananas
+node "$P/build.mjs"
+.venv/bin/python "$P/sound.py"
+npm run check -- "$P" --no-browser-gpu
+node .agents/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.15 render "$P" --fps 30 --workers 2 --no-browser-gpu --strict --crf 16 --output out/antimateria-bananas_v02.mp4
+.venv/bin/python "$P/verify.py"
+```
+
+`verify.py` valida o master v01. As duas tomadas Gemini estão preservadas; o render reutiliza `narracao.wav` sem acesso à API. `build.mjs` prepara fonte, SVG, GSAP, HTML e legendas a partir do roteiro e das transcrições. `art.js` desenha a rig e os objetos, `film.js` dirige os planos. `--test` em `build.mjs` gera apenas os cinco segundos iniciais; executar sem essa opção para restaurar o episódio.
 
 ## Pacote de produção
 - [roteiro.md](roteiro.md): texto integral aprovado, final com piada da banana.

@@ -1,0 +1,5 @@
+# Aprendizados de produção
+
+1. O teste curto passou com um setter JS para o tempo; com 153,2 s e dois áudios, a análise de automação de volume do runtime 0.10.15 passou a redesenhar o canvas a 60 Hz para cada faixa. O depurador mostrou `N5 → totalTime → set time → frame` na abertura. Trocar o acessor pelo método de propriedade do GSAP (`driver.time(value)`) manteve o seek mesmo com callbacks suprimidos. Check, snapshots e render passaram com essa versão.
+2. Validar rótulos com a legenda ativa. A ressalva no rodapé do telefone ficava encoberta em 12,8 s. Subir a ressalva resolveu a leitura nas duas telas. Separar o painel de contagem do estado futuro também evitou herdar “Ano 5” após 100 bilhões de anos.
+3. A voz sintetizada em uma única tomada deixou só 1,67 s para a última frase. A retomada do balanço inteiro abriu intervalos de mais de um segundo entre as perdas. A divisão dos grupos de legenda respeita os silêncios medidos. A correlação temporal confirma o alinhamento da voz exportada, sem avaliar interpretação.
