@@ -1,0 +1,7 @@
+# Óbidos — observações de produção
+
+- Comparação em escala: o envelope do município é muito mais alto que largo. Com a mesma escala de área, a Jamaica cabe no espaço horizontal que sobra ao lado dele. O posicionamento das bandeiras e dos números independe da altura do país; a régua acompanha o fator de escala. Inspeção em 5 e 10,9 s.
+- O desenho de cobertura do solo local foi conferido por amostras do raster na seção da régua. Isso permite distinguir no quadro o canal, o trecho urbanizado e a mata. Na visão regional, a linha hidrográfica generalizada não serve para estimar largura.
+- Nas primeiras amostras, o enquadramento deixava pouco espaço para as lanças acima do navio e o trecho de mata herdava a rua da maquete urbana. A projeção foi deslocada 54 px para baixo e as duas margens receberam vegetação na vista histórica e na mata. Conferências em 24, 84 e 88,55 s. Para a entrada de carga, comparar também o trecho contínuo 85–89 s.
+- Em Canvas, o `check` não mede contraste dos glifos desenhados. Conferir a arte na folha de telefone e também nos estados intermediários. O `snapshot --review` distribui cinco instantes neste projeto de uma cena contínua, insuficientes para os 19 beats; `--at` deve ser uma chamada separada.
+- Para a voz, conferir a cadeia texto → solicitação → legenda e comparar por correlação os trechos PCM do MP4 com o WAV. O primeiro teste detecta edição de texto, o segundo detecta deslocamento e perda de voz. Nenhum deles substitui a escuta da pronúncia.

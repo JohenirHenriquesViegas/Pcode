@@ -1,0 +1,8 @@
+# Revisão — Óbidos v01
+
+`out/obidos-pais_v01.mp4` · 62.655.072 bytes · SHA-256 `c987af7b14ef143a0ea13cefff6de826f7d408257ca6c48761b0eac20a139c86`
+
+- `npm test`: 31/31. `npm run check -- miolonario/videos/obidos-pais`: passou. Aviso `canvas_content_at_edge` à direita em 73,25 / 89,528 / 122,083 s: a maquete ocupa o quadro até as bordas intencionalmente. Contraste do Canvas revisado por amostragem visual, sem medição WCAG automática. Teste separado de 4 s do carregamento, snapshots pontuais e revisão em miniatura.
+- Conferidos 24 quadros extraídos do MP4, incluindo primeiro e último, Israel 5,03 s, Jamaica 11,3 s, fortificação 30,07 s, estreito 34,03 s, repasses 49 e 53,77 s, hipótese 62,67 s, diferença 68,87 s, obra e carga 83,17–89,03 s, Fobó 97 s, limite 102,5 s, rota 108,8 s, negociação 116,33 s e resolução 144,2–146,47 s.
+- `ffprobe` e `validar.py`: decodificação integral H.264 720 × 1280, 30 fps, 4.395 quadros, 146,5 s; AAC estéreo 48 kHz com a mesma duração. Luma média mínima 34/255. EBU R128: −17,9 LUFS, pico verdadeiro −1,8 dBTP. Seis janelas de voz de 0 a 145 s: correlação de 0,9753 a 0,9912 com o original em mono, sem deslocamento medido. Texto de síntese e legendas correspondem às 348 palavras do roteiro. A última palavra termina em 144,82 s na transcrição.
+- Limites: neste ambiente não houve reprodução audiovisual para escuta em tempo real nem teste em aparelho físico. Pendentes de avaliação humana: pronúncia, interpretação, mix perceptivo e ritmo contínuo. Imagens culturais são ilustrações editoriais; a maquete não reproduz o traçado urbano nem projetos de engenharia.
