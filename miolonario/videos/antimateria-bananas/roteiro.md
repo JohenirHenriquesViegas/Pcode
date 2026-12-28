@@ -2,6 +2,8 @@
 
 Status: texto aprovado para produção por João, 28/12/2026. Somente o texto sob "Narração" deve ser sintetizado. As rubricas de cena ficam em direcao-audiovisual.md. Não substituir a piada final.
 
+Crédito visual (não narrar esta nota): @arthurcasimirorodrigues, autor da sugestão confirmado por João. Mostrar durante a fala sobre o seguidor; preservar o texto da narração.
+
 ## Narração
 
 Uma simples banana é capaz de produzir antimatéria.
