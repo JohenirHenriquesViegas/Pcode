@@ -1,6 +1,6 @@
 # Narração condensada — contingência de duração
 
-Não substituir o roteiro.md antes de gerar e medir a versão integral. Use esta redação somente se a integral, com interpretação rápida e atempo de até 1.4, não couber abaixo de 180 segundos com dicção aceitável. A sequência e o resultado são os mesmos; comparações e dados complementares podem aparecer na imagem. Não falar este cabeçalho nem a nota.
+Não substituir o roteiro.md antes de gerar e medir a versão integral. Se a integral, com interpretação rápida e atempo de até 1.4, não couber abaixo de 180 segundos (com respiro final e dicção aceitável), parar e avisar o produtor. Somente usar esta redação após uma nova autorização explícita de João. A sequência e o resultado são os mesmos; comparações e dados complementares podem aparecer na imagem. Não falar este cabeçalho nem a nota.
 
 ## Narração
 
