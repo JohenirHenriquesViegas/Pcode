@@ -475,6 +475,7 @@ function frame(time){
 const driver={get value(){return t},set value(v){frame(v)}}
 const tl=gsap.timeline({paused:true}).to(driver,{value:160,duration:160,ease:'none'},0)
 window.__timelines=window.__timelines||{}
+window.__timelines.confronto=tl
 Promise.all([...load,document.fonts.load('80px Anton'),document.fonts.load('700 32px Plex')]).then(()=>{
- ready=true;frame(t);window.__timelines.confronto=tl
+ ready=true;frame(t)
 })

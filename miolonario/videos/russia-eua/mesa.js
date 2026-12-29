@@ -4,7 +4,10 @@ const {sin,cos,PI,abs,min,max,exp}=Math, W='#fff9e9',K='#040b18',R='#ff4936',B='
 for(let file of ['pacific west east south ua cu nome tw kr ir oil br','us ru ua cu cn tw kr kp jp il ir br']){
  for(let name of file.split(' ')){
   let map=file.startsWith('pacific'),img=new Image
-  I[(map?'m':'')+name]=img;img.src='assets/'+name+(map?'.jpg':'.png');load.push(img.decode())
+  I[(map?'m':'')+name]=img
+  img.decoding='sync'
+  load.push(new Promise((ok,fail)=>{img.onload=ok;img.onerror=fail}))
+  img.src='assets/'+name+(map?'.jpg':'.png')
  }
 }
 const clamp=x=>min(1,max(0,x)),q=(a,d=1)=>clamp((t-a)/d),e=(a,d=.55)=>1-(1-q(a,d))**4,m=(a,d)=>.5-.5*cos(PI*q(a,d)),mix=(a,b,u)=>a+(b-a)*u
