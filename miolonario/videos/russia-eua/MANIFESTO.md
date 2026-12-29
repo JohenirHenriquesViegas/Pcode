@@ -1,0 +1,22 @@
+# Rússia × EUA • registro da produção
+
+Projeto independente em `miolonario/videos/russia-eua/`. A montagem está em `filme.js`; `mesa.js` desenha a câmera, bandeiras, texto e explosões; `modelos.js` contém as miniaturas. Os dois canvases têm relógio absoluto GSAP. Os uniformes, as cenas de multidão e diplomacia, as aeronaves, os veículos, a indústria e os objetos de consumo são desenhos originais. O blindado usa sólidos com projeção ortográfica; personagens são recortes articulados desenhados em Canvas. Mapas e bandeiras não indicam posições militares. Notas, combates, preços e resultados após a entrada da ficção são ilustrativos. A folha do armistício é reconstituição. Não foram usadas filmagens de ataques.
+
+## Som e texto
+
+O original integral de 331,700 s não passou no limite (236,928 s a 1,4×). João autorizou `roteiro-condensado.md`. Charon, Gemini 3.8 Flash TTS: 191,610 s → 158,364667 s via `atempo=1.21`. O crédito na tela preserva @wyllianx_z. Os WAVs anteriores estão em `voz-v01` e `voz-condensada-v01`. Para o filme usar **assets/voz.wav**.
+
+Roteiro de render: o texto de `voz-condensada-v01/texto.txt` com uma correção histórica, entre 59,65 e 63,40 s: “Em mil novecentos e cinquenta e três, houve um armistício na Coreia, não um tratado de paz.” A Coreia do Sul não assinou. Ver [National Archives](https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state). Mesma voz e motor, estilo “Brazilian Portuguese. Fast, energetic and conversational Reels documentary, urgent but controlled. Crisp articulation, very short pauses, no shouting. Match an incisive three-second historical aside.” WAV de 4,04 s em `assets/armisticio.wav`, `atempo=1.11`, ganho −1,5 dB. O trecho ajustado foi retranscrito com faster-whisper base. `fala.py` monta o PCM e gera `assets/cues.js` pelos índices da transcrição final, com correções de segmentação, acentos, números e nomes. Palavras fundidas pelo reconhecimento têm subdivisões aproximadas. Não sobrescrever a transcrição original.
+
+`som.py` sintetiza a trilha e os efeitos em pistas separadas, sem samples externos. Pulso de 120 bpm, baixo e ostinato; quedas de densidade no armistício, mudança de continente e negociação. Ruído filtrado, osciladores e envelopes para motores, vento, alertas e transientes. O HTML define os ganhos de reprodução.
+
+## Fontes
+
+- [Dados e fontes editoriais](fontes.md) fornecidos com o roteiro. GFP 2026: inventário e efetivo estimados; SIPRI 2025: dólares nominais. Art. 5 não implica resposta militar idêntica. A comparação de orçamentos não calcula um novo valor por paridade. Sem projeção econômica real.
+- [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), domínio público: raster Natural Earth I com relevo e água e limites Admin 0, ambos 1:50 milhões. `atlas.py` contém URLs e centros, colore por ADM0_A3 e projeta em globo ortográfico. JPGs locais `pacific`, `east`, `west`, `south`, `nome`, `ua`, `tw`, `kr`, `ir`, `oil`, `cu`, `br`. Generalização da costa e interpretação territorial do conjunto de dados, sem juízo de soberania. Não usar para medir fronteiras ou áreas. A posição de Nome é o centro da projeção. Os demais ícones são referências regionais.
+- Bandeiras nacionais via [FlagCDN](https://flagcdn.com/), uso público, `https://flagcdn.com/w320/{código}.png`: ru, us, ua, cn, tw, kp, kr, jp, il, ir e cu. Brasil reaproveitado da produção Óbidos, assim como Anton, IBM Plex (licenças OFL em assets) e GSAP 3.15 (licença padrão da distribuição). Sem imagens remotas em runtime.
+- Pesquisa no catálogo oficial e inspeção local: `animated-bar-chart` (crescimento power3.out em `chart`), `directional-wipe` (máscara inclinada e entrada com deslocamento em `frame`), `caption-editorial-emphasis` (ajuste de largura e destaque no início, `captions`). Adaptações em Canvas. `camera-shake` inspecionado, substituído por vibração curta em função do impacto. A referência Óbidos orientou a passagem entre escalas e a legibilidade em tela pequena.
+
+## Reprodução
+
+Os recursos estão incluídos. A partir da raiz, para regenerar som e legendas, executar com `.venv/bin/python` os scripts `som.py` e `fala.py` desta pasta. `atlas.py` só é necessário para refazer as projeções. Conferir `npm run check -- miolonario/videos/russia-eua`. Render via CLI HyperFrames 0.10.81, `render miolonario/videos/russia-eua --fps 30 --quality delivery --video-bitrate 4150k --workers 2 -o out/russia-eua_v02.mp4` (usar versão livre). Conferir com `validar.py` passando o caminho do novo MP4.
