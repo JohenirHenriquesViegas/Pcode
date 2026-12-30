@@ -1,0 +1,9 @@
+# Matrix • O universo da resenha
+
+Master 1280 × 720, 30 fps. O novato descobre uma cidade, investiga os moradores e acaba virando patrimônio do arquivo. Animação de recorte em perspectiva, olhos e mãos grandes, tinta azul quase preta, reflexos creme, sombras violetas e cor de identificação por avatar. Barlow Condensed Black Italic para as chamadas. Sem legendas corridas sobre os cartões. Cortes secos na quebra de expectativa, movimentos laterais nas descobertas, rasgos de luz no transporte.
+
+O plano de montagem está em `cuts.json` por linha do roteiro, com deixas, elenco Gemini e pausas. `timing.json` registra os segundos e apresentações após a medição. 01–04: Terra e Brasil, queda do celular, torre e mirante, rua e contra-ataque. 05–08: invulnerabilidade, transmissão dos galos, portas, sessão sincronizada e corredor sentimental. 09–11: duelo impossível, anúncio de Elias, sala de investigação. 12–16: fios do passado, comercial macro, João suspeito, memória e órbita. 17–20: museu QC, diagnóstico, vitral e corte para água, recusa e captura do próprio autor. 21–22: volta panorâmica, entrada do espectador, reprise, créditos e carimbo.
+
+Catálogo HyperFrames: `camera-shake` integrado por extração do sampler determinista em assets/shake.js para impacto e tremor da câmera no canvas. Portais, cartões, cenários, rigs e textos próprios compartilham perspectiva e oclusão na mesma superfície. Trilha, efeitos e edição de voz locais em mix.py; conferir aberturas, pausas, transições, dicção por transcrição e integridade pós-encode.
+
+Mapa: Code for America, click_that_hood, brazil-states.geojson; continentes Natural Earth 110m (domínio público). Bandeiras flags-brasil 0.3.0 (ver assets/CREDITOS.md), Portugal via hampusborgos/country-flags. Barlow Condensed: OFL. Reconstituições gráficas do roteiro fornecido. Nenhum print, foto de integrante, convite externo ou áudio clonado.

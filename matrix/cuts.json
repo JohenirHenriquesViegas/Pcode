@@ -1,0 +1,893 @@
+[
+ {
+  "i": 98,
+  "s": 1,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Slow, solemn, epic nature documentary with dramatic pauses.",
+  "text": "O Brasil possui 26 estados, um Distrito Federal e milhões de pessoas com acesso à internet. Infelizmente, algumas delas se encontraram. Dessa colisão surgiu o Matrix.",
+  "gap": 2
+ },
+ {
+  "i": 108,
+  "s": 2,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Eu tava procurando um lugar pra ficar, conhecer umas pessoas e perder um pouquinho do meu tempo. Até que eu encontrei isso aqui.",
+  "gap": 0.38
+ },
+ {
+  "i": 109,
+  "s": 2,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Mais de trezentos integrantes. Ah, pô... parece legal.",
+  "gap": 2
+ },
+ {
+  "i": 113,
+  "s": 2,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Stunned, quietly incredulous.",
+  "text": "Caralho.",
+  "gap": 0.9
+ },
+ {
+  "i": 119,
+  "s": 2,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Eu entrei num grupo de WhatsApp e, aparentemente, o desgraçado tinha construído uma cidade.",
+  "gap": 0.38
+ },
+ {
+  "i": 125,
+  "s": 3,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Esse é o Mateus. O homem que teve a porra da ideia. Criou o grupo, criou bots, montou um ecossistema... e por algum motivo achou que liberar acesso aos seres humanos seria uma boa decisão.",
+  "gap": 0.38
+ },
+ {
+  "i": 129,
+  "s": 3,
+  "w": "A",
+  "v": "Kore",
+  "style": "Brazilian Portuguese, natural acting, clear diction. precise robotic female system announcement. ",
+  "text": "Solicitação de entrada recebida.",
+  "gap": 0.38
+ },
+ {
+  "i": 130,
+  "s": 3,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Beleza. E quem controla isso tudo?",
+  "gap": 0.38
+ },
+ {
+  "i": 134,
+  "s": 3,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O Dash. Administrador. O negócio tá pegando fogo e ele tá numa paz que eu gostaria de ter.",
+  "gap": 0.38
+ },
+ {
+  "i": 138,
+  "s": 3,
+  "w": "D",
+  "v": "Umbriel",
+  "style": "Brazilian Portuguese, natural acting, clear diction. calm adult, almost sleepy. ",
+  "text": "Tá tudo sob controle.",
+  "gap": 1.4
+ },
+ {
+  "i": 141,
+  "s": 3,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Tem até servidor no Mine, mano.",
+  "gap": 0.38
+ },
+ {
+  "i": 149,
+  "s": 4,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Essa é a Sol. Se você mandar 'bom dia' num horário suficientemente perigoso, ela e a Julia conseguem transformar isso numa discussão que não pode passar na Sessão da Tarde.",
+  "gap": 2.1
+ },
+ {
+  "i": 154,
+  "s": 4,
+  "w": "S",
+  "v": "Aoede",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult, playful friendly teasing. ",
+  "text": "Oi, bb!",
+  "gap": 0.38
+ },
+ {
+  "i": 155,
+  "s": 4,
+  "w": "N",
+  "v": "Leda",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult, happy greeting. ",
+  "text": "Oi, amor!",
+  "gap": 0.8
+ },
+ {
+  "i": 156,
+  "s": 4,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Stunned, quietly incredulous.",
+  "text": "Caralho, o Acre tem internet.",
+  "gap": 0.38
+ },
+ {
+  "i": 157,
+  "s": 4,
+  "w": "A",
+  "v": "Kore",
+  "style": "Brazilian Portuguese, natural acting, clear diction. precise robotic female system announcement. ",
+  "text": "Conexão detectada.",
+  "gap": 0.38
+ },
+ {
+  "i": 162,
+  "s": 4,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Esse é o John, o Gêmeo. Tem o mesmo nome que eu. A diferença é que, se você farpar ele, o negócio volta com juros.",
+  "gap": 1
+ },
+ {
+  "i": 169,
+  "s": 5,
+  "w": "T",
+  "v": "Fenrir",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young man, casual gamer, mischievous. ",
+  "text": "Opa, mano... eu tive uma ideia aqui.",
+  "gap": 1.2
+ },
+ {
+  "i": 172,
+  "s": 5,
+  "w": "T",
+  "v": "Fenrir",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young man, casual gamer, mischievous. ",
+  "text": "Era resenha, mano.",
+  "gap": 1.4
+ },
+ {
+  "i": 176,
+  "s": 5,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Stunned, quietly incredulous.",
+  "text": "O filho da puta tem passiva.",
+  "gap": 0.38
+ },
+ {
+  "i": 184,
+  "s": 6,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "No meio de trezentas pessoas, o Pedrin conseguiu fundar o setor esportivo. Não me pergunte qual esporte.",
+  "gap": 1
+ },
+ {
+  "i": 189,
+  "s": 6,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "E esse é o Roger. O maluco sai, volta e aparentemente tem mais arquivo de figurinha de rosto das meninas do grupo do que espaço no celular.",
+  "gap": 0.38
+ },
+ {
+  "i": 193,
+  "s": 6,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "A Nana saiu.",
+  "gap": 1.6
+ },
+ {
+  "i": 196,
+  "s": 6,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Ah. Voltou.",
+  "gap": 3.7
+ },
+ {
+  "i": 207,
+  "s": 7,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O Léo, também conhecido como Canão, ainda criou o Lizy Move. O cara fez um cinema onde a galera consegue criar salas e assistir junto. Pô, isso aqui é tecnologia de verdade.",
+  "gap": 1
+ },
+ {
+  "i": 217,
+  "s": 8,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Esse é o Will. Guarda bem esse nome. Daqui a pouco, você vai entender por quê.",
+  "gap": 0.38
+ },
+ {
+  "i": 221,
+  "s": 8,
+  "w": "P",
+  "v": "Algenib",
+  "style": "Brazilian Portuguese, natural acting, clear diction. deep luxurious seductive adult male commercial announcer, slow and velvety. ",
+  "text": "Alcance extraordinário. Conversão pendente.",
+  "gap": 0.38
+ },
+ {
+  "i": 222,
+  "s": 8,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O cidadão trabalha no atacado.",
+  "gap": 0.38
+ },
+ {
+  "i": 228,
+  "s": 8,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "A Carol teve um especial de Natal tão lendário que a ceia resolveu voltar. O resto a classificação indicativa que lute.",
+  "gap": 7.6
+ },
+ {
+  "i": 236,
+  "s": 8,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Esse aqui nem o sistema conseguiu localizar. Mas nós conseguimos localizar uma coisa...",
+  "gap": 2.2
+ },
+ {
+  "i": 244,
+  "s": 9,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O apelido é Mineiro, o DDD é do Paraná. Enfim, não vou entrar nessa discussão.",
+  "gap": 0.38
+ },
+ {
+  "i": 248,
+  "s": 9,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Explosive shocked comic outburst, shout the uppercase words!",
+  "text": "O cara tá com ciúme de um personagem que nem existe. QUE PORRA É ESSA?",
+  "gap": 1
+ },
+ {
+  "i": 251,
+  "s": 9,
+  "w": "S",
+  "v": "Aoede",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult, playful friendly teasing. ",
+  "text": "Eu namoro com quem, menino? Não namoro com ninguém.",
+  "gap": 0.38
+ },
+ {
+  "i": 252,
+  "s": 9,
+  "w": "M",
+  "v": "Achird",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young man, deadpan serious, innocent. ",
+  "text": "Comigo.",
+  "gap": 0.38
+ },
+ {
+  "i": 253,
+  "s": 9,
+  "w": "S",
+  "v": "Aoede",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult, playful friendly teasing. ",
+  "text": "Uai, mas você não era da Kay?",
+  "gap": 0.38
+ },
+ {
+  "i": 254,
+  "s": 9,
+  "w": "M",
+  "v": "Achird",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young man, deadpan serious, innocent. ",
+  "text": "Eu não sou de ninguém.",
+  "gap": 3.4
+ },
+ {
+  "i": 264,
+  "s": 10,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. Grand theatrical medieval proclamation, booming, rage building into a furious shout on ASTRY.",
+  "text": "Nunca tive tanta convicção q essa porra deveria ser nukada...",
+  "gap": 0.38
+ },
+ {
+  "i": 266,
+  "s": 10,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Explosive shocked comic outburst, shout the uppercase words!",
+  "text": "E ESSE FILHO DA PUTA AÍ VAI ME AJUDAR A ENTENDER A PORRA TODA.",
+  "gap": 1.5
+ },
+ {
+  "i": 277,
+  "s": 11,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Tá. A gente veio pra conhecer pessoas. Eu já vi um campeonato de galo, um cinema, um homem intangível e um maluco com ciúme de um personagem fictício. Me explica uma coisa.",
+  "gap": 0.38
+ },
+ {
+  "i": 278,
+  "s": 11,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Tu quer entender isso mesmo?",
+  "gap": 0.38
+ },
+ {
+  "i": 279,
+  "s": 11,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Quero.",
+  "gap": 0.38
+ },
+ {
+  "i": 280,
+  "s": 11,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Então puxa a cadeira. Isso aqui vai dar merda.",
+  "gap": 1.2
+ },
+ {
+  "i": 285,
+  "s": 11,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O Mateus ainda fez um comando de namoro. A estabilidade emocional, pelo visto, foi deixada para um update futuro.",
+  "gap": 0.38
+ },
+ {
+  "i": 290,
+  "s": 12,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Segundo os relatos, o histórico do Will já começou com a Cacau. Depois teve a Nana. Depois o Will e a Santine ficaram juntos. Só que a Santine tinha uma história anterior com o Reggie.",
+  "gap": 0.38
+ },
+ {
+  "i": 293,
+  "s": 12,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Depois o Will voltou pra Nana, e a Santine voltou a conversar com o Reggie.",
+  "gap": 0.7
+ },
+ {
+  "i": 295,
+  "s": 12,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Pera. Voltou pra quem?",
+  "gap": 0.38
+ },
+ {
+  "i": 296,
+  "s": 12,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Pra versão anterior, caralho.",
+  "gap": 1
+ },
+ {
+  "i": 299,
+  "s": 12,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O grupo chama ele de rodado. Eu começo a suspeitar que o Akame guarda relacionamento em cache.",
+  "gap": 0.38
+ },
+ {
+  "i": 302,
+  "s": 12,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Ah, não. Não acredito que vocês fizeram uma figurinha dessa porra.",
+  "gap": 1
+ },
+ {
+  "i": 310,
+  "s": 13,
+  "w": "P",
+  "v": "Algenib",
+  "style": "Brazilian Portuguese, natural acting, clear diction. deep luxurious seductive adult male commercial announcer, slow and velvety. ",
+  "text": "Acaba de chegar ao mercado... Uiu.",
+  "gap": 0.38
+ },
+ {
+  "i": 311,
+  "s": 13,
+  "w": "P",
+  "v": "Algenib",
+  "style": "Brazilian Portuguese, natural acting, clear diction. deep luxurious seductive adult male commercial announcer, slow and velvety. ",
+  "text": "Cinquenta por cento Cacau. Cinquenta por cento Nana.",
+  "gap": 1.1
+ },
+ {
+  "i": 313,
+  "s": 13,
+  "w": "P",
+  "v": "Algenib",
+  "style": "Brazilian Portuguese, natural acting, clear diction. deep luxurious seductive adult male commercial announcer, slow and velvety. ",
+  "text": "Com uma breve passagem pelo Acre.",
+  "gap": 1
+ },
+ {
+  "i": 318,
+  "s": 13,
+  "w": "U",
+  "v": "Zubenelgenubi",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male, thoughtfully puzzled. ",
+  "text": "acho que isso não vai caber na minha bunda.",
+  "gap": 1.5
+ },
+ {
+  "i": 321,
+  "s": 13,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Stunned, quietly incredulous.",
+  "text": "Eu vou largar esse vídeo.",
+  "gap": 1.4
+ },
+ {
+  "i": 327,
+  "s": 14,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Não! Esse é o Mineiro, não o Will. São duas novelas diferentes, porra.",
+  "gap": 0.38
+ },
+ {
+  "i": 330,
+  "s": 14,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "A Kaylane me contou que gostava do Mineiro, e que a Santine, amiga dela, tinha mandado um print de uma conversa. O resultado foi aquela frase que virou patrimônio do Matrix.",
+  "gap": 0.38
+ },
+ {
+  "i": 334,
+  "s": 14,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "E quando eu fui pedir os detalhes...",
+  "gap": 0.38
+ },
+ {
+  "i": 335,
+  "s": 14,
+  "w": "K",
+  "v": "Sulafat",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young woman from Minas, dry sarcasm. ",
+  "text": "se vc fosse confiável eu te contaria a situação",
+  "gap": 1.5
+ },
+ {
+  "i": 337,
+  "s": 14,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Ela te conhece bem.",
+  "gap": 0.8
+ },
+ {
+  "i": 338,
+  "s": 14,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Mas força o sotaque de mineiro",
+  "gap": 0.38
+ },
+ {
+  "i": 339,
+  "s": 14,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Explosive shocked comic outburst, shout the uppercase words!",
+  "text": "PÔ, MAS EU TAVA FAZENDO PESQUISA.",
+  "gap": 1
+ },
+ {
+  "i": 342,
+  "s": 14,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Meu irmão, esse cara arrumou um rival que nem tem CPF.",
+  "gap": 0.38
+ },
+ {
+  "i": 348,
+  "s": 15,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "A Isa também tem uma peculiaridade. Eu mencionei um tal de Henrik. O suposto registro? Um !namorar.",
+  "gap": 0.38
+ },
+ {
+  "i": 349,
+  "s": 15,
+  "w": "I",
+  "v": "Callirrhoe",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young woman confused and amused. ",
+  "text": "quem é henrikkk",
+  "gap": 0.38
+ },
+ {
+  "i": 350,
+  "s": 15,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O cara que usou !namorar com vc",
+  "gap": 0.38
+ },
+ {
+  "i": 351,
+  "s": 15,
+  "w": "I",
+  "v": "Callirrhoe",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young woman confused and amused. ",
+  "text": "quem é henrik",
+  "gap": 0.38
+ },
+ {
+  "i": 352,
+  "s": 15,
+  "w": "I",
+  "v": "Callirrhoe",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young woman confused and amused. ",
+  "text": "n sei",
+  "gap": 0.38
+ },
+ {
+  "i": 353,
+  "s": 15,
+  "w": "I",
+  "v": "Callirrhoe",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young woman confused and amused. ",
+  "text": "quem é",
+  "gap": 0.6
+ },
+ {
+  "i": 356,
+  "s": 15,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Aí eu fui lá e mandei o print do comando aceito.",
+  "gap": 0.38
+ },
+ {
+  "i": 359,
+  "s": 15,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Sistema reiniciado.",
+  "gap": 2
+ },
+ {
+  "i": 369,
+  "s": 16,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Slow, solemn, epic nature documentary with dramatic pauses.",
+  "text": "A ciência tentou durante séculos desenvolver o movimento perpétuo. A Matrix descobriu um com duas pessoas.",
+  "gap": 0.38
+ },
+ {
+  "i": 371,
+  "s": 16,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Então acabou.",
+  "gap": 0.8
+ },
+ {
+  "i": 373,
+  "s": 16,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Não.",
+  "gap": 0.9
+ },
+ {
+  "i": 374,
+  "s": 16,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Agora acabou.",
+  "gap": 0.8
+ },
+ {
+  "i": 376,
+  "s": 16,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Explosive shocked comic outburst, shout the uppercase words!",
+  "text": "TAMBÉM NÃO, PORRA.",
+  "gap": 1
+ },
+ {
+  "i": 379,
+  "s": 16,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Alguém ativa o modo criança desse negócio, pelo amor de Deus.",
+  "gap": 1
+ },
+ {
+  "i": 391,
+  "s": 17,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Até aí eu pensei: beleza, tem umas histórias, umas confusões. MAS E ESSAS FIGURINHAS DESGRAÇADAS?",
+  "gap": 0.38
+ },
+ {
+  "i": 393,
+  "s": 17,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Aqui, se tu falar merda uma vez... acabou.",
+  "gap": 0.8
+ },
+ {
+  "i": 394,
+  "s": 17,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Você responde uma mensagem com QC e o negócio transforma a fala numa figurinha de citação. O detalhe é que o cara realmente escreveu aquilo. Não foi inventado.",
+  "gap": 0.38
+ },
+ {
+  "i": 399,
+  "s": 17,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "O desgraçado construiu a Biblioteca de Alexandria das figurinhas.",
+  "gap": 3
+ },
+ {
+  "i": 406,
+  "s": 18,
+  "w": "C",
+  "v": "Charon",
+  "style": "Brazilian Portuguese, natural acting, clear diction. mature solemn scientific documentary narrator. ",
+  "text": "Alguns fenômenos observados entre os moradores do Matrix desafiam a ciência.",
+  "gap": 4.4
+ },
+ {
+  "i": 411,
+  "s": 18,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Stunned, quietly incredulous.",
+  "text": "Eu não vou nem tentar explicar essa porra.",
+  "gap": 1
+ },
+ {
+  "i": 419,
+  "s": 19,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Ah. Esqueci que o próprio informante também é uma das provas.",
+  "gap": 1
+ },
+ {
+  "i": 423,
+  "s": 19,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. Grand theatrical medieval proclamation, booming, rage building into a furious shout on ASTRY.",
+  "text": "...nunca tive tanta convicção q essa porra deveria ser nukada, eu odeio TODOS DO TIME ASTRY...",
+  "gap": 1.2
+ },
+ {
+  "i": 430,
+  "s": 19,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Esse é o cara que me ajudou a fazer o vídeo, tá?",
+  "gap": 0.38
+ },
+ {
+  "i": 431,
+  "s": 19,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Eu só tava um pouquinho irritado.",
+  "gap": 0.38
+ },
+ {
+  "i": 432,
+  "s": 19,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Explosive shocked comic outburst, shout the uppercase words!",
+  "text": "UM POUQUINHO?",
+  "gap": 1
+ },
+ {
+  "i": 439,
+  "s": 20,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Na época que eu fui pedir material, uma coisa me chamou atenção. Tinha mais de trezentas pessoas naquele grupo. Mas quando eu fui pedir colaboração...",
+  "gap": 3
+ },
+ {
+  "i": 442,
+  "s": 20,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Ninguém queria meter a cara.",
+  "gap": 0.38
+ },
+ {
+  "i": 444,
+  "s": 20,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Menos esse desgraçado.",
+  "gap": 1.7
+ },
+ {
+  "i": 448,
+  "s": 20,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Tu queria era arrumar um problema.",
+  "gap": 0.38
+ },
+ {
+  "i": 449,
+  "s": 20,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Eu tava pesquisando.",
+  "gap": 1.3
+ },
+ {
+  "i": 451,
+  "s": 20,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. ",
+  "text": "Não, não, não... apaga essa porra.",
+  "gap": 2
+ },
+ {
+  "i": 466,
+  "s": 21,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Sincere, laugh a little, warm and intimate.",
+  "text": "Eu entrei procurando um grupo pra passar o tempo. Encontrei uma cidade de desgraçados, um bot, um cinema, um servidor no Mine e umas histórias que eu preferia não saber.",
+  "gap": 0.9
+ },
+ {
+  "i": 468,
+  "s": 21,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Sincere, laugh a little, warm and intimate.",
+  "text": "E, no fim, acabei ficando.",
+  "gap": 2
+ },
+ {
+  "i": 475,
+  "s": 22,
+  "w": "E",
+  "v": "Orus",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult male from Bahia, warm baritone, dry teasing delivery with a smile. ",
+  "text": "Ó. Entrou mais um.",
+  "gap": 0.38
+ },
+ {
+  "i": 476,
+  "s": 22,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Stunned, quietly incredulous.",
+  "text": "Coitado.",
+  "gap": 1.2
+ },
+ {
+  "i": 478,
+  "s": 22,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Sincere, laugh a little, warm and intimate.",
+  "text": "Foda-se. A resenha é garantida.",
+  "gap": 1.6
+ },
+ {
+  "i": 482,
+  "s": 22,
+  "w": "J",
+  "v": "Puck",
+  "style": "Brazilian Portuguese, natural acting, clear diction. young adult from Rio, casual, witty, spontaneous comic commentary, amused then exasperated. Slow, solemn, epic nature documentary with dramatic pauses.",
+  "text": "E, infelizmente... mais uma delas encontrou o Matrix.",
+  "gap": 11
+ }
+]
