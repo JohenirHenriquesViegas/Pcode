@@ -9,6 +9,7 @@ function draw(time){
  // Contraplanos: a resposta ocupa a lente até a próxima batida.
  const close={125:[.55,544,340,1.34],134:[.73,690,316,1.38],149:[.43,690,272,1.22],162:[.38,500,254,1.19],169:[.34,640,280,1.31],176:[.59,907,364,1.28],189:[.74,751,359,1.24],217:[.54,693,319,1.21],266:[.45,354,372,1.35],278:[0,1024,372,1.55],279:[0,204,361,1.68],295:[0,1025,363,1.43],302:[.36,394,355,1.34],321:[0,282,356,1.55],334:[0,244,342,1.49],337:[0,1052,339,1.52],359:[.32,634,293,1.27],391:[.54,325,329,1.28],393:[.27,896,367,1.26],431:[0,1024,367,1.47],432:[0,233,314,1.72],476:[0,278,353,1.51]}
  Object.assign(close,{125:[.55,762,366,1.18],134:[.73,890,290,1.17],149:[.43,640,195,1.14],169:[.34,640,151,1.21],189:[.74,694,530,1.13],266:[.45,361,437,1.23],432:[0,248,383,1.48]})
+ if(I===321&&tail>0)delete close[I]
  if(close[I]&&p>=close[I][0]){
   let [when,x,y,w]=close[I],a=w+.08*exp(-(p-when)*23)
   c.translate(x,y);c.scale(a,a);c.translate(-x,-y)
@@ -81,7 +82,7 @@ function voxel(){
  for(let j=0;j<16;j++)rect((rand(j)*1480+T*19)%1480-140,rand(j+3)*271,162,29,'#ffffff7a')
  for(let j=0;j<22;j++){let y=450+floor(2*sin(j*.82+1))*68;for(let b=0;b<7;b++){rect(j*68,y+b*68,68,68,b?'#975542':'#77da37',0,ink);rect(j*68+7,y+7+b*68,33,12,b?'#b97d46':'#cdff56')}}
  for(let j=0;j<4;j++){let x=90+j*363;rect(x,197,42,228,'#683736');rect(x-63,105,176,154,'#17a568',0,ink);rect(x-18,55,104,95,'#30dd71',0,ink)}
- actor(0,317+u*96,461+42*sin(7*u),.86,1,'w');sign('MINE  /  SERVIDOR MATRIX',680,607,635,77)
+ actor(0,S===21?288+(p-.73)*5170:317+u*96,461+42*sin(7*u),.86,1,'w');sign('MINE  /  SERVIDOR MATRIX',680,607,635,77)
 }
 function tour(){
  let v=T*89
@@ -118,7 +119,7 @@ function tour(){
   rect(140,493,641,57,'#e57444',7,ink,8);actor(3,260,577,1.1,1,'',I===155?-.17:0);actor(9,576,595,1.13,1,I===155?'a':'');actor(8,1126-(I===149?0:145),622,1.21,-1,'aw')
   if(I!==149)sign(I===154?'OI, BB!':'OI, AMOR!',I===154?923:536,142,320,77,I===154?aqua:gold)
  }
- if([156,157].includes(I)){bg('#14163c','#294994');rays(700,360,'#fff6dc19');at(760,326,1+.23*ease(u*3),-.11);c.drawImage(flags.AC,-280,-190,560,380);pop();sign('ACRE  •  ONLINE',745,597,556,90);if(I===156)actor(0,187,787,1.72,1,'?');else bot(224,343,1.1)}
+ if([156,157].includes(I)){bg('#14163c','#294994');rays(700,360,'#fff6dc19');at(760,326,1+.23*ease(u*3),-.11);c.drawImage(flags.AC,-280,-190,560,380);pop();if(I===157||u>1.16)sign('ACRE  •  ONLINE',745,597,556,90);if(I===156)actor(0,187,787,1.72,1,'?');else bot(224,343,1.1)}
  if(I===162){
   actor(4,331,616,1.45,1,'a');actor(0,935,637,1.45,-1,p>.82?'?':'',p>.82?.56:0)
   if(p<.58){for(let x of [332,925])sign('JOÃO PAULO',x,105,342,75,x===332?gold:red);text('VS',639,309,113,paper,222,ink)}
@@ -211,6 +212,7 @@ function corridor(){
   sign('RETORNO   '+'.'.repeat(1+floor(T*4)%3),853,495,452,71);if(I===222)sign('ATACADO',788,267,528,135,red,-.24)
  }
  if(I===228&&tail<.1){
+  let p=clamp(u/d)
   room('bed')
   for(let j=0;j<5;j++)path([890,58+j*77,749-j*33,236+j*77,1032+j*33,236+j*77],'#008755',ink,8)
   for(let j=0;j<32;j++)oval(891+(rand(j+4)-.5)*328,158+rand(j)*343,12,12,(j+floor(T*3))%2?gold:red)
@@ -387,11 +389,14 @@ function archive(){
   else quote('ELIAS   /   QC','...nunca tive tanta convicção q essa porra deveria ser nukada,',583,.97)
  }else if([430,431,432].includes(I)){
   room();pair(I===432?'?':'');rect(-100,555,1480,230,'#814135',4,ink,10)
-  let h=I===430?501-133*sin(p*PI):503;at(928,h,1,-.18);path([-50,-71,50,-71,33,49,-35,49],'#b9fffaad',ink,6);rect(-35,-24,69,62,sky);pop();sign('ASTRY',694,597,162,46,paper)
+  let sip=I===430?sin(p*PI):0;at(928+91*sip,501-48*sip,1,-.18+.85*sip);path([-50,-71,50,-71,33,49,-35,49],'#b9fffaad',ink,6);rect(-35,-24,69,62,sky);pop();sign('ASTRY',694,597,162,46,paper)
   if(I===432)burst(686,603,u)
  }else if(I===439||I===442){
   city(1,true);for(let j=0;j<12;j++){let x=133+204*(j%6),y=420+192*floor(j/6);actor([10,8,21,3,9,14,25,17,4,16,28,2][j],x,y,.88,j%2?-1:1,tail<0&&I===439?'a':'')}
   at(639,819-269*ease((p-.48)*3),1,.18);rect(-34,-106,68,342,ink,12);oval(0,-126,72,86,'#574d77',ink,11);for(let j=-2;j<3;j++)line([-49,-126+21*j,49,-126+21*j],ink,9);pop()
+  if(I===439&&u>.48&&u<3.9){
+   at(640,124,back((u-.48)*4));rect(-266,-41,532,96,ink,17,gold,6);text('SANTINE  /  OPINIÃO',0,-19,29,aqua);text('“a maioria é panela”',0,23,53);pop()
+  }
   if(I===439&&tail>0)sign('...',642,146,201,73)
   if(I===442){actor(4,624,683,1.58,1,'!');sign('NÃO ME METE NISSO',643,121,571,84,gold)}
  }else if(I===444){room();actor(7,633,671,1.57,1,'a');folder(800,504,1.18);spark(890,374,1.84,gold)}
