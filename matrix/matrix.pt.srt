@@ -1,0 +1,604 @@
+1
+00:00:00,000 --> 00:00:02,440
+O Brasil possui 26 estados,
+
+2
+00:00:02,440 --> 00:00:07,080
+um Distrito Federal e milhões de pessoas
+com acesso à internet.
+
+3
+00:00:07,440 --> 00:00:10,680
+Infelizmente, algumas delas
+se encontraram.
+
+4
+00:00:10,920 --> 00:00:14,450
+Dessa colisão surgiu o Matrix.
+
+5
+00:00:16,450 --> 00:00:19,920
+Eu tava procurando um lugar pra
+ficar, conhecer umas pessoas
+
+6
+00:00:19,920 --> 00:00:25,100
+e perder um pouquinho do meu tempo.
+Até que eu encontrei isso aqui.
+
+7
+00:00:25,480 --> 00:00:28,990
+Mais de trezentos integrantes.
+Ah, pô... parece legal.
+
+8
+00:00:30,990 --> 00:00:32,860
+Caralho.
+
+9
+00:00:33,760 --> 00:00:35,740
+Eu entrei num grupo de WhatsApp e,
+
+10
+00:00:35,740 --> 00:00:39,770
+aparentemente, o desgraçado
+tinha construído uma cidade.
+
+11
+00:00:40,150 --> 00:00:43,360
+Esse é o Mateus. O homem
+que teve a porra da ideia.
+
+12
+00:00:43,360 --> 00:00:47,600
+Criou o grupo, criou bots,
+montou um ecossistema... e
+
+13
+00:00:47,600 --> 00:00:52,150
+por algum motivo achou que liberar acesso
+aos seres humanos seria uma boa decisão.
+
+14
+00:00:52,530 --> 00:00:56,630
+Solicitação de entrada recebida.
+
+15
+00:00:57,010 --> 00:00:59,430
+Beleza. E quem controla isso tudo?
+
+16
+00:00:59,810 --> 00:01:02,860
+O Dash. Administrador.
+
+17
+00:01:02,860 --> 00:01:06,140
+O negócio tá pegando fogo e ele tá
+numa paz que eu gostaria de ter.
+
+18
+00:01:06,520 --> 00:01:07,840
+Tá tudo sob controle.
+
+19
+00:01:09,240 --> 00:01:11,390
+Tem até servidor no Mine, mano.
+
+20
+00:01:11,770 --> 00:01:13,780
+Essa é a Sol.
+
+21
+00:01:13,780 --> 00:01:18,800
+Se você mandar 'bom dia' num horário
+suficientemente perigoso, ela e a Julia
+
+22
+00:01:18,800 --> 00:01:23,260
+conseguem transformar isso numa discussão
+que não pode passar na Sessão da Tarde.
+
+23
+00:01:25,360 --> 00:01:26,940
+Oi, bb!
+
+24
+00:01:27,320 --> 00:01:28,720
+Oi, amor!
+
+25
+00:01:29,520 --> 00:01:32,130
+Caralho, o Acre tem internet.
+
+26
+00:01:32,510 --> 00:01:34,470
+Conexão detectada.
+
+27
+00:01:34,850 --> 00:01:38,140
+Esse é o John, o Gêmeo.
+Tem o mesmo nome que eu.
+
+28
+00:01:38,140 --> 00:01:42,733
+A diferença é que, se você farpar
+ele, o negócio volta com juros.
+
+29
+00:01:43,733 --> 00:01:46,369
+Opa, mano... eu tive uma ideia aqui.
+
+30
+00:01:47,569 --> 00:01:50,227
+Era resenha, mano.
+
+31
+00:01:51,627 --> 00:01:53,971
+O filho da puta tem passiva.
+
+32
+00:01:54,351 --> 00:01:56,360
+No meio de trezentas pessoas,
+
+33
+00:01:56,360 --> 00:02:00,882
+o Pedrin conseguiu fundar o setor
+esportivo. Não me pergunte qual esporte.
+
+34
+00:02:01,882 --> 00:02:05,640
+E esse é o Roger. O maluco
+sai, volta e aparentemente
+
+35
+00:02:05,640 --> 00:02:10,345
+tem mais arquivo de figurinha de rosto das
+meninas do grupo do que espaço no celular.
+
+36
+00:02:10,726 --> 00:02:12,115
+A Nana saiu.
+
+37
+00:02:13,715 --> 00:02:15,256
+Ah. Voltou.
+
+38
+00:02:18,956 --> 00:02:22,400
+O Léo, também conhecido como
+Canão, ainda criou o Lizy Move.
+
+39
+00:02:22,400 --> 00:02:27,020
+O cara fez um cinema onde a galera
+consegue criar salas e assistir junto. Pô,
+
+40
+00:02:27,020 --> 00:02:29,087
+isso aqui é tecnologia de verdade.
+
+41
+00:02:30,087 --> 00:02:33,808
+Esse é o Will. Guarda bem esse nome.
+Daqui a pouco, você vai entender por quê.
+
+42
+00:02:34,188 --> 00:02:39,760
+Alcance extraordinário.
+Conversão pendente.
+
+43
+00:02:40,140 --> 00:02:42,604
+O cidadão trabalha no atacado.
+
+44
+00:02:42,984 --> 00:02:48,260
+A Carol teve um especial de Natal tão
+lendário que a ceia resolveu voltar.
+
+45
+00:02:48,260 --> 00:02:50,715
+O resto a classificação
+indicativa que lute.
+
+46
+00:02:58,315 --> 00:03:00,880
+Esse aqui nem o sistema
+conseguiu localizar.
+
+47
+00:03:00,880 --> 00:03:04,175
+Mas nós conseguimos
+localizar uma coisa...
+
+48
+00:03:06,375 --> 00:03:11,357
+O apelido é Mineiro, o DDD é do Paraná.
+Enfim, não vou entrar nessa discussão.
+
+49
+00:03:11,737 --> 00:03:16,213
+O cara tá com ciúme de um personagem
+que nem existe. QUE PORRA É ESSA?
+
+50
+00:03:17,213 --> 00:03:20,833
+Eu namoro com quem, menino?
+Não namoro com ninguém.
+
+51
+00:03:21,213 --> 00:03:22,077
+Comigo.
+
+52
+00:03:22,457 --> 00:03:24,910
+Uai, mas você não era da Kay?
+
+53
+00:03:25,290 --> 00:03:26,730
+Eu não sou de ninguém.
+
+54
+00:03:27,031 --> 00:03:29,980
+[eco] Eu não sou de ninguém.
+
+55
+00:03:30,130 --> 00:03:34,538
+Nunca tive tanta convicção q
+essa porra deveria ser nukada...
+
+56
+00:03:34,918 --> 00:03:39,369
+E ESSE FILHO DA PUTA AÍ VAI ME
+AJUDAR A ENTENDER A PORRA TODA.
+
+57
+00:03:40,869 --> 00:03:46,500
+Tá. A gente veio pra conhecer pessoas.
+Eu já vi um campeonato de galo,
+
+58
+00:03:46,500 --> 00:03:51,360
+um cinema, um homem intangível e
+
+59
+00:03:51,360 --> 00:03:56,044
+um maluco com ciúme de um personagem
+fictício. Me explica uma coisa.
+
+60
+00:03:56,424 --> 00:03:58,527
+Tu quer entender isso mesmo?
+
+61
+00:03:58,907 --> 00:03:59,557
+Quero.
+
+62
+00:03:59,938 --> 00:04:04,419
+Então puxa a cadeira.
+Isso aqui vai dar merda.
+
+63
+00:04:05,619 --> 00:04:09,560
+O Mateus ainda fez um comando de namoro.
+
+64
+00:04:09,560 --> 00:04:14,038
+A estabilidade emocional, pelo visto,
+foi deixada para um update futuro.
+
+65
+00:04:14,418 --> 00:04:20,580
+Segundo os relatos, o histórico
+do Will já começou com a Cacau.
+
+66
+00:04:20,580 --> 00:04:26,000
+Depois teve a Nana. Depois o
+Will e a Santine ficaram juntos.
+
+67
+00:04:26,000 --> 00:04:30,472
+Só que a Santine tinha uma
+história anterior com o Reggie.
+
+68
+00:04:30,852 --> 00:04:33,940
+Depois o Will voltou pra Nana,
+
+69
+00:04:33,940 --> 00:04:37,853
+e a Santine voltou a
+conversar com o Reggie.
+
+70
+00:04:38,553 --> 00:04:41,613
+Pera. Voltou pra quem?
+
+71
+00:04:41,994 --> 00:04:44,132
+Pra versão anterior, caralho.
+
+72
+00:04:45,132 --> 00:04:48,560
+O grupo chama ele de rodado.
+
+73
+00:04:48,560 --> 00:04:52,105
+Eu começo a suspeitar que o Akame
+guarda relacionamento em cache.
+
+74
+00:04:52,485 --> 00:04:57,146
+Ah, não. Não acredito que vocês
+fizeram uma figurinha dessa porra.
+
+75
+00:04:58,146 --> 00:05:02,334
+Acaba de chegar ao mercado... Uiu.
+
+76
+00:05:02,714 --> 00:05:08,233
+Cinquenta por cento Cacau.
+Cinquenta por cento Nana.
+
+77
+00:05:09,333 --> 00:05:12,408
+Com uma breve passagem pelo Acre.
+
+78
+00:05:13,408 --> 00:05:16,716
+acho que isso não vai
+caber na minha bunda.
+
+79
+00:05:18,216 --> 00:05:19,631
+Eu vou largar esse vídeo.
+
+80
+00:05:21,032 --> 00:05:25,661
+Não! Esse é o Mineiro, não o Will.
+São duas novelas diferentes, porra.
+
+81
+00:05:26,041 --> 00:05:28,200
+A Kaylane me contou
+que gostava do Mineiro,
+
+82
+00:05:28,200 --> 00:05:32,120
+e que a Santine, amiga dela, tinha
+mandado um print de uma conversa.
+
+83
+00:05:32,120 --> 00:05:35,271
+O resultado foi aquela frase
+que virou patrimônio do Matrix.
+
+84
+00:05:35,651 --> 00:05:37,518
+E quando eu fui pedir os detalhes...
+
+85
+00:05:37,898 --> 00:05:41,518
+se vc fosse confiável eu
+te contaria a situação
+
+86
+00:05:43,018 --> 00:05:45,645
+Ela te conhece bem.
+
+87
+00:05:46,445 --> 00:05:49,118
+Mas força o sotaque de mineiro
+
+88
+00:05:49,498 --> 00:05:52,197
+PÔ, MAS EU TAVA FAZENDO PESQUISA.
+
+89
+00:05:53,197 --> 00:05:57,103
+Meu irmão, esse cara arrumou
+um rival que nem tem CPF.
+
+90
+00:05:57,483 --> 00:06:02,180
+A Isa também tem uma peculiaridade.
+Eu mencionei um tal de Henrik.
+
+91
+00:06:02,180 --> 00:06:06,078
+O suposto registro? Um !namorar.
+
+92
+00:06:06,458 --> 00:06:08,544
+quem é henrikkk
+
+93
+00:06:08,924 --> 00:06:12,519
+O cara que usou !namorar com vc
+
+94
+00:06:12,899 --> 00:06:14,161
+quem é henrik
+
+95
+00:06:14,541 --> 00:06:15,711
+n sei
+
+96
+00:06:16,091 --> 00:06:16,813
+quem é
+
+97
+00:06:17,414 --> 00:06:22,031
+Aí eu fui lá e mandei o
+print do comando aceito.
+
+98
+00:06:22,411 --> 00:06:24,112
+Sistema reiniciado.
+
+99
+00:06:26,112 --> 00:06:31,040
+A ciência tentou durante séculos
+desenvolver o movimento perpétuo.
+
+100
+00:06:31,040 --> 00:06:34,411
+A Matrix descobriu um com duas pessoas.
+
+101
+00:06:34,791 --> 00:06:35,920
+Então acabou.
+
+102
+00:06:36,720 --> 00:06:37,529
+Não.
+
+103
+00:06:38,429 --> 00:06:39,733
+Agora acabou.
+
+104
+00:06:40,533 --> 00:06:42,113
+TAMBÉM NÃO, PORRA.
+
+105
+00:06:43,113 --> 00:06:46,520
+Alguém ativa o modo criança
+desse negócio, pelo amor de Deus.
+
+106
+00:06:47,520 --> 00:06:51,360
+Até aí eu pensei: beleza, tem
+umas histórias, umas confusões.
+
+107
+00:06:51,360 --> 00:06:54,290
+MAS E ESSAS FIGURINHAS DESGRAÇADAS?
+
+108
+00:06:54,670 --> 00:06:58,137
+Aqui, se tu falar merda
+uma vez... acabou.
+
+109
+00:06:58,937 --> 00:07:03,660
+Você responde uma mensagem com QC e o
+negócio transforma a fala numa figurinha de
+
+110
+00:07:03,660 --> 00:07:08,855
+citação. O detalhe é que o cara realmente
+escreveu aquilo. Não foi inventado.
+
+111
+00:07:09,235 --> 00:07:13,804
+O desgraçado construiu a Biblioteca
+de Alexandria das figurinhas.
+
+112
+00:07:16,804 --> 00:07:22,614
+Alguns fenômenos observados entre os
+moradores do Matrix desafiam a ciência.
+
+113
+00:07:27,014 --> 00:07:29,293
+Eu não vou nem tentar
+explicar essa porra.
+
+114
+00:07:30,293 --> 00:07:33,444
+Ah. Esqueci que o próprio
+informante também é uma das provas.
+
+115
+00:07:34,444 --> 00:07:39,420
+...nunca tive tanta convicção q
+essa porra deveria ser nukada,
+
+116
+00:07:39,420 --> 00:07:42,340
+eu odeio TODOS DO TIME ASTRY...
+
+117
+00:07:43,540 --> 00:07:45,674
+Esse é o cara que me
+ajudou a fazer o vídeo, tá?
+
+118
+00:07:46,054 --> 00:07:48,265
+Eu só tava um pouquinho irritado.
+
+119
+00:07:48,645 --> 00:07:49,274
+UM POUQUINHO?
+
+120
+00:07:50,274 --> 00:07:54,580
+Na época que eu fui pedir material,
+uma coisa me chamou atenção. Tinha mais
+
+121
+00:07:54,580 --> 00:07:59,899
+de trezentas pessoas naquele grupo.
+Mas quando eu fui pedir colaboração...
+
+122
+00:08:02,899 --> 00:08:04,465
+Ninguém queria meter a cara.
+
+123
+00:08:04,845 --> 00:08:06,597
+Menos esse desgraçado.
+
+124
+00:08:08,297 --> 00:08:10,628
+Tu queria era arrumar um problema.
+
+125
+00:08:11,008 --> 00:08:12,221
+Eu tava pesquisando.
+
+126
+00:08:13,521 --> 00:08:15,817
+Não, não, não... apaga essa porra.
+
+127
+00:08:17,817 --> 00:08:21,080
+Eu entrei procurando um
+grupo pra passar o tempo.
+
+128
+00:08:21,080 --> 00:08:26,640
+Encontrei uma cidade de
+desgraçados, um bot, um cinema,
+
+129
+00:08:26,640 --> 00:08:31,444
+um servidor no Mine e umas
+histórias que eu preferia não saber.
+
+130
+00:08:32,344 --> 00:08:34,369
+E, no fim, acabei ficando.
+
+131
+00:08:36,369 --> 00:08:38,056
+Ó. Entrou mais um.
+
+132
+00:08:38,436 --> 00:08:39,387
+Coitado.
+
+133
+00:08:40,588 --> 00:08:44,168
+Foda-se. A resenha é garantida.
+
+134
+00:08:45,768 --> 00:08:50,900
+E, infelizmente... mais uma
+delas encontrou o Matrix.
+
