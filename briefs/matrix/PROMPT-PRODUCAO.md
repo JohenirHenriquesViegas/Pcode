@@ -1,19 +1,13 @@
-# ORDEM DE PRODUÇÃO — MATRIX
+# ORDEM DE PRODUÇÃO — MATRIX V03
 
-Leia integralmente `briefs/matrix/MATRIX-ROTEIRO-FINAL.md`. Este é o roteiro canônico e a direção audiovisual integral, com 22 cenas, todos os personagens selecionados, DDDs revisados, as últimas correções de identidade, a abertura aprovada e as piadas de continuidade.
+Leia INTEGRALMENTE `briefs/matrix/MATRIX-ROTEIRO-V03.md`. A V03 é uma reconstrução do filme, não um patch visual nem a reexecução do roteiro antigo. O arquivo MATRIX-ROTEIRO-FINAL.md é histórico; em caso de divergência, a V03 manda. Preserve V02 e demais projetos.
 
-Trabalhe neste repositório Pcode. Consulte `AGENTS.md`, o catálogo e as skills HyperFrames pertinentes, e `GEMINI-TTS.md` para o elenco vocal. Preserve o fluxo técnico existente e os outros projetos. Não comece a renderizar antes de ter o áudio/diálogos e uma compreensão clara da encenação.
+- Faça o filme integral com personagens 2D redesenhados (sem chibi) em ambientes 3D reais, câmera cinematográfica, profundidade, luz e sombra, atuação e mudanças de gênero motivadas por piadas.
+- Valide o casting por ID único antes de animar. Gigica=Kanjika/Jijika, namorada de Léo=Kannon/Canão. Não existe um integrante chamado Kanji. Santi namora Nathally. Santine e Santana são outros. Léo e Mateus devem ter pele clara, assim como Uiu. Não confunda Mineiro com Uiu, nem Cacau com Carol. Não invente membros ou relações.
+- Mantenha a abertura exata, ritmo jovem, narrador e protagonista João com a mesma voz. Preserve A VOZ DA NAVE da V02, mesmo se houver problema ou troca de modelo TTS. Não exija amostras aprovadas. Siga GEMINI-TTS.md, respeitando cotas e usando fallback Gemini oficial compatível quando houver disponibilidade. Reutilize áudio bom da V02.
+- Reescreva a encenação das piadas com causalidade; não jogue objetos/citações sem contexto. A propaganda 50% Cacau/50% Nana é o padrão de humor, preserve a sacada. Tavin na praça com pedras e intangibilidade e a esquete do cachorro; Nico com gogó e QC explicado; Mineiro com rival de papel e declaração de independência; Elias/Astry; o ciclo da novela, os demais núcleos e a seção adicional de piadas do roteiro devem aparecer. Liberdade ampla para melhorar a direção e inventar novos payoffs e transições, não para mudar fatos ou adicionar integrantes.
+- Consulte `briefs/matrix/assets/referencias/` para a foto autorizada do Nico com gogó. Se faltar, siga a reconstituição original do roteiro; não invente fotografia, print ou fonte.
+- Use o fluxo HyperFrames do Pcode, AGENTS.md, skills/catálogo pertinentes. Não perder tempo com slides, prompts de confirmação, nova proposta ou prévia sem conclusão. Faça animatic internamente, revise as durações e produza. A duração sugerida é flexível; não amputar o master para caber em Reels. Master 16:9, resolução conforme capacidade, de preferência 720p/30 ou superior.
+- Render final em `out/matrix-completo_v03.mp4`. Assista e ouça integralmente, verifique todas as correções, aplique o checklist do roteiro e só então entregue o caminho real, duração e especificações. Não publicar em redes sociais. Não sobrescrever V02.
 
-Você tem liberdade artística EXTREMA para aprimorar a comédia, encenação, fotografia, câmera, montagem, ritmo, atuação, transições, motion, VFX, SFX e direção artística. Não seja um mero executor: pense como diretor. Preserve o cânone, a abertura exata, os bordões reais, a diversidade de estilos e todas as cenas essenciais; não transforme informações pessoais incertas em fatos nem invente citações.
-
-A missão é fazer quem conhece o Matrix chorar de rir e quem não conhece querer entrar. Não é uma retrospectiva, não é um documentário comum, não é um slideshow. Crie um mundo virtual habitado, com personagens em ação e apresentações rápidas por bandeiras e DDD.
-
-## Duração e Reels
-
-A estimativa de 7min45s é apenas referência narrativa. O produtor quer preservar TODO o material do roteiro, sem amputar histórias para tentar encaixar em três minutos. Instagram permite Reels de até 20 minutos, mas informa que vídeos acima de três minutos não são recomendados a novos públicos (https://srt.facebook.com/help/instagram/2720958398006062).
-
-O formato final ainda está em discussão: se a prioridade for Reels, planeje o enquadramento vertical 9:16 desde o início e não faça crop automático de cenas horizontais. Preserve um master integral; cortes de descoberta abaixo de três minutos são uma possibilidade complementar, e não substituem o filme. Se for necessário decidir uma proporção definitiva antes de executar, alinhe isso com João, sem reduzir o roteiro até obter essa decisão.
-
-## Entrega
-
-Entregue somente quando o filme integral estiver montado e renderizado. Revise o MP4 inteiro, verifique as falas, as bandeiras, os nomes, a câmera e a mixagem, corrija falhas essenciais, e indique o caminho real em `out/`. Mantenha as versões anteriores, os demais projetos e as credenciais protegidos. Não publique em redes sociais sem pedido.
+Objetivo: um filme original que o grupo queira ver inteiro e recortar em memes, não uma sequência de fichas. A comédia precisa funcionar também para quem nunca ouviu falar do Matrix.
