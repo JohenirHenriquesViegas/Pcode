@@ -20,4 +20,10 @@ if sum(f.stat().st_size for f in files)>100000000:
  args+=['-pass','2']
 else:args+=['-c:v','copy']
 sp.run(args+['-map','1:a:0','-c:a','aac','-b:a','112k','-ar','48000','-movflags','+faststart',out],check=True)
+# O demuxer concat pode levar o priming AAC das partes para a PTS de vídeo.
+start=float(sp.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=start_time','-of','csv=p=0',out]))
+if start:
+ corrected=out.with_suffix('.aligned.mp4')
+ sp.run(['ffmpeg','-nostdin','-loglevel','error','-n','-itsoffset',str(-start),'-i',out,'-i',out,'-map','0:v','-map','1:a','-map_metadata','1','-map_chapters','1','-c','copy','-movflags','+faststart',corrected],check=True)
+ corrected.replace(out)
 print(out,out.stat().st_size)
